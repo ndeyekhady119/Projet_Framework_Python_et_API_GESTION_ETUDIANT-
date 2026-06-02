@@ -157,6 +157,14 @@ ENV/
 env.bak/
 venv.bak/
 
+
+BACKEND/app/__pycache__/
+BACKEND/app/venv/
+BACKEND/app/venv/
+*.pyc
+__init__.py
+
+node_modules/
 # Spyder project settings
 .spyderproject
 .spyproject
